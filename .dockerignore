@@ -1,0 +1,13 @@
+# Ignorar archivos de desarrollo y sistema
+.git
+.gitignore
+.env.example
+node_modules
+npm-debug.log
+vendor
+tests
+.phpunit.result.cache
+docker-compose.yml
+README.md
+.editorconfig
+.styleci.yml
